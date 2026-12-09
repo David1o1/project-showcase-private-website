@@ -160,6 +160,9 @@ faster.
 - Migrating from third-party services to backend-controlled systems
 - Learned how to implement honeypot spam protection using hidden form fields and server-side validation
 - Gained experience building reusable React components and integrating frontend and backend validation logic
+- Designing a separate logging pipeline that fails safely
+- Securing service-to-service calls with API keys
+- Authentication vs authorization with NextAuth v5 and a database allowlist
 
 ---
 
