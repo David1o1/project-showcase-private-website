@@ -136,6 +136,8 @@ break a registration.
 Developers get a quick overview of critical events and can trace user errors
 faster.
 
+---
+---
 
 # 📸 Visuals
 
