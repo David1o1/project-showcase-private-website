@@ -141,15 +141,15 @@ faster.
 
 # 📸 Visuals
 
-- Language toggle in action:
+## Language toggle in action:
 
   <img width="717" height="400" alt="Kapture 2026-05-19 at 17 44 58" src="https://github.com/user-attachments/assets/f3a0badf-8631-41db-8c64-16bdcfaafd3a" />
 
-- Form submission flow:
+## Form submission flow:
 
 <img width="946" height="528" alt="Kapture 2026-05-19 at 17 48 32" src="https://github.com/user-attachments/assets/3692c6bc-b4ba-40ba-b072-732533704963" />
 
-- DashboardPreview page
+## DashboardPreview page
 <img width="752" height="494" alt="Skjermbilde 2026-12-09 kl  17 16 48" src="https://github.com/user-attachments/assets/ca16dc4c-44e2-4031-b238-3ec6006942cd" />
 
 ---
