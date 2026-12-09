@@ -151,7 +151,7 @@ faster.
 
 ## DashboardPreview page: 
 
-<img width="752" height="494" alt="Skjermbilde 2026-12-09 kl  17 16 48" src="https://github.com/user-attachments/assets/ca16dc4c-44e2-4031-b238-3ec6006942cd" />
+<img width="1920" height="1080" alt="DashbaordDesign" src="https://github.com/user-attachments/assets/a0821046-6938-4814-b1c8-9246f846e3b1" />
 
 ---
 
