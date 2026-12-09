@@ -151,7 +151,8 @@ faster.
 
 ## DashboardPreview page: 
 
-<img width="1920" height="1080" alt="DashbaordDesign" src="https://github.com/user-attachments/assets/a0821046-6938-4814-b1c8-9246f846e3b1" />
+<img width="1920" height="1080" alt="DashbaordDesign" src="https://github.com/user-attachments/assets/2fc6b31d-d1b3-41d6-b4f3-4ff70553e9d8" />
+
 
 ---
 
