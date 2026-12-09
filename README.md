@@ -149,6 +149,8 @@ faster.
 
 <img width="946" height="528" alt="Kapture 2026-05-19 at 17 48 32" src="https://github.com/user-attachments/assets/3692c6bc-b4ba-40ba-b072-732533704963" />
 
+- DashboardPreview page
+<img width="752" height="494" alt="Skjermbilde 2026-12-09 kl  17 16 48" src="https://github.com/user-attachments/assets/ca16dc4c-44e2-4031-b238-3ec6006942cd" />
 
 ---
 
