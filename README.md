@@ -104,6 +104,39 @@ Added bot protection to the registration forms.
 - Created reusable components and helper functions to reduce code duplication
 ---
 
+---
+
+## 4. 📊 Centralized Logging & Log Dashboard
+
+Vercel's built-in logs gave us an overview, but not enough detail to debug
+problems real users hit. I built a separate logging service and a developer
+dashboard.
+
+### Architecture
+
+Website → HTTP POST (API key) → Log API → Prisma → PostgreSQL → Protected dashboard
+
+The website sends logs to a separate service, so a logging failure can never
+break a registration.
+
+### What I built
+
+- **Ingest API** secured with a shared secret and input validation
+- **Fail-safe logging helper** with timeout and error handling
+- **Developer dashboard** using the website's design tokens: status colour
+  coding, whole-table counts, tabs (All / Errors / Warnings / Success) and
+  search through URL parameters
+- **Google login with a database allowlist** (NextAuth v5), checked in both
+  the proxy and the page
+- **Sample-data preview route** to review the design before login was ready
+
+
+### Impact
+
+Developers get a quick overview of critical events and can trace user errors
+faster.
+
+
 # 📸 Visuals
 
 - Language toggle in action:
